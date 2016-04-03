@@ -9,4 +9,4 @@ Circuit
 
 Détail des composantes
 
-[Vidéo de démonstration](https://player.vimeo.com/video/161385909)
+Vidéo de [démonstration du fonctionnement](https://player.vimeo.com/video/161385909)
